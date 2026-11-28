@@ -183,3 +183,8 @@
   h2 a { text-decoration: none; }
   .sources li { margin-bottom: 18px; }
   .sources a { overflow-wrap: anywhere; }
+  .hebrew { display: block; font-size: 1.35rem; color: var(--text); }
+  .toc { border: 1px solid var(--line); padding: 0 20px; margin-top: 28px; }
+  .toc summary { padding: 16px 0; font-size: 1.25rem; }
+  .toc ol { padding: 0 0 12px 20px; }
+  .toc li { margin-bottom: 6px; }
