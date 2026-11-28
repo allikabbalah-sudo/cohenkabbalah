@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cohenkabbalah.vercel.app/sitemap.xml
